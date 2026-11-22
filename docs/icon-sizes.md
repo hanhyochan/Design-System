@@ -1,6 +1,6 @@
 # SVG 원본과 견본 크기
 
-Foundation에 포함된 SVG 394개를 파일명 순으로 정리했습니다. 원본 속성은 SVG 파일에서, 견본 너비는 Storybook 아이콘 갤러리에서 가져왔습니다. [SVG 원본](../packages/foundation/src/icons/) · [갤러리 표시 규칙](../apps/storybook/stories/foundation/Icons.stories.tsx) · [파일별 견본 너비](../apps/storybook/stories/foundation/icon-gallery-groups.ts)
+Foundation에 포함된 SVG 396개를 파일명 순으로 정리했습니다. 원본 속성은 SVG 파일에서, 견본 너비는 Storybook 아이콘 갤러리에서 가져왔습니다. [SVG 원본](../packages/foundation/src/icons/) · [갤러리 표시 규칙](../apps/storybook/stories/foundation/Icons.stories.tsx) · [파일별 견본 너비](../apps/storybook/stories/foundation/icon-gallery-groups.ts)
 
 - **원본 너비 × 높이**는 루트 `<svg>`의 `width`와 `height` 값입니다. `-`는 해당 속성이 생략됐다는 뜻입니다.
 - **viewBox 너비 × 높이**는 SVG 내부 좌표계의 크기입니다. 소수점은 원본의 정밀도를 유지했습니다.
@@ -136,6 +136,7 @@ Foundation에 포함된 SVG 394개를 파일명 순으로 정리했습니다. �
 | `icon_cursor_click_1.svg` | 24 × 24 | 24 × 24 | 24 |
 | `icon_cutlery_1.svg` | 16.9570313 × 22.453125 | 16.9570313 × 22.453125 | 18 |
 | `icon_cutlery_2.svg` | 17.3085938 × 22.2304688 | 17.3085938 × 22.2304688 | 18 |
+| `icon_desktop.svg` | 64 × 64 | 64 × 64 | 24 |
 | `icon_dice_1.svg` | 20.015625 × 21.75 | 20.015625 × 21.75 | 24 |
 | `icon_document_1.svg` | 17.015625 × 20.015625 | 17.015625 × 20.015625 | 18 |
 | `icon_document_2.svg` | 17.015625 × 20.015625 | 17.015625 × 20.015625 | 18 |
@@ -254,6 +255,7 @@ Foundation에 포함된 SVG 394개를 파일명 순으로 정리했습니다. �
 | `icon_menu_medium_2.svg` | 24.4995117 × 20.9511628 | 24.4995117 × 20.9511628 | 24 |
 | `icon_menu_medium_3.svg` | 16.9101563 × 14.4726563 | 16.9101563 × 14.4726563 | 24 |
 | `icon_mic_1.svg` | 17.203125 × 23.390625 | 17.203125 × 23.390625 | 18 |
+| `icon_mobile.svg` | 64 × 64 | 64 × 64 | 24 |
 | `icon_more_circle_1.svg` | 22.0078125 × 22.0078125 | 22.0078125 × 22.0078125 | 24 |
 | `icon_more_horizontal_1.svg` | 16.9833984 × 3 | 16.9833984 × 3 | 24 |
 | `icon_more_horizontal_2.svg` | 17.5546875 × 4.0078125 | 17.5546875 × 4.0078125 | 24 |

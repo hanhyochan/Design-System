@@ -9,7 +9,7 @@
 | 패키지 | 포함 내용 | 단독 사용 |
 |---|---|---|
 | `@h_designsystem/tokens` | 색상·4배수 길이 CSS 변수 | 토큰만 필요한 프로젝트 |
-| `@h_designsystem/foundation` | 타이포그래피·공통/개별 CSS·SVG 394개 | Tokens와 함께 CSS·SVG 사용 |
+| `@h_designsystem/foundation` | 타이포그래피·공통/개별 CSS·SVG 396개 | Tokens와 함께 CSS·SVG 사용 |
 | `@h_designsystem/ui` | Lit 컴포넌트·React 연결·화면 기준 설정·브라우저 배포 파일 | Foundation·Tokens와 함께 사용 |
 
 UI는 Foundation에, Foundation은 Tokens에 의존합니다. 폴더만 나눈 구조가 아니라 각각 설치·버전 관리할 수 있는 세 패키지입니다. UI 사용 시 공용 스타일은 시작점에서 한 번 불러옵니다.
@@ -196,7 +196,7 @@ Field는 TextInput·UnderlineTextInput·TextArea·AutoHeightTextArea·Select와 
 
 ## SVG
 
-Foundation 패키지에 기존 SVG 394개를 모두 포함하지만 사이트 방문자에게 전부 다운로드시키지는 않습니다. 체크·비밀번호 눈·셀렉트 화살표 등 내부 필수 아이콘은 UI에 포함합니다.
+Foundation 패키지에 SVG 396개를 모두 포함하지만 사이트 방문자에게 전부 다운로드시키지는 않습니다. 체크·비밀번호 눈·셀렉트 화살표 등 내부 필수 아이콘은 UI에 포함합니다.
 
 ```tsx
 import search from '@h_designsystem/foundation/icons/icon_search_medium_2.svg';
