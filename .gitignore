@@ -2,6 +2,9 @@ node_modules/
 **/dist/
 **/storybook-static/
 *.tgz
+!/h_designsystem-tokens-0.2.0.tgz
+!/h_designsystem-foundation-0.2.0.tgz
+!/h_designsystem-ui-0.2.0.tgz
 *.tsbuildinfo
 debug-storybook.log
 

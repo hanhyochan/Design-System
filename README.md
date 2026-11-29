@@ -30,7 +30,7 @@ UI는 Foundation에, Foundation은 Tokens에 의존합니다. 폴더만 나눈 �
 
 ## 설치와 첫 사용
 
-디자인 시스템 저장소에서 설치 파일을 만듭니다.
+저장소 루트의 Tokens·Foundation·UI `.tgz` 세 개는 Git으로 관리합니다. `git pull`로 받은 설치 파일을 바로 사용할 수 있습니다. 소스를 수정했다면 아래 명령으로 세 파일을 다시 만들고 소스와 함께 커밋합니다.
 
 ```bash
 npm install
