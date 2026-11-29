@@ -12,12 +12,14 @@ $sizes: (
 );
 
 @each $role, $sizes-for-role in $sizes {
-  $line-height: 1.5;
-  @if $role == display or $role == headline {
-    $line-height: 1.25;
-  }
-
   @each $size in $sizes-for-role {
+    $line-height: 1.5;
+    @if $size >= 16 and $size <= 90 {
+      $line-height: 1.4;
+    } @else if $role == display or $role == headline {
+      $line-height: 1.25;
+    }
+
     @each $weight in 300, 400, 500, 600, 700 {
       .h_designSystem-type-#{$role}_#{$size}_#{$weight} {
         @extend %font-size-#{$size};

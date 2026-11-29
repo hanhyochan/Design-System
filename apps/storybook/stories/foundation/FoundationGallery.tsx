@@ -77,7 +77,8 @@ export function TypographyGallery({ language, selected, as, children }: { langua
       <GalleryTable typography columns={['이름', '크기', '굵기', '행간', '예시 텍스트']}>
         {typographyNames.filter(name => !selectedName || selectedName === name).map(name => {
           const [category, size, weight] = name.split('_');
-          const lineHeight = lang === 'en' && size === '115' ? 1.2 : ['display', 'headline'].includes(category) ? 1.25 : 1.5;
+          const lineHeight = Number(size) >= 16 && Number(size) <= 90 ? 1.4
+            : lang === 'en' && size === '115' ? 1.2 : ['display', 'headline'].includes(category) ? 1.25 : 1.5;
           return <tr key={name} data-gallery-typography={name}>
             <th scope="row">{name}</th><td>{size}px</td><td>{weight} · {weights[weight]}</td><td>{lineHeight}</td>
             <td><Text ref={selected ? preview : undefined} as={as} typography={selected ?? name} language={lang} lang={lang}>{children ?? (lang === 'ko' ? '좋은 디자인은 읽기 쉬운 글자에서 시작됩니다.' : 'Good design begins with text that is clear and easy to read.')}</Text></td>

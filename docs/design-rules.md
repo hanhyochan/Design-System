@@ -37,7 +37,7 @@
 
 ## 타이포그래피
 
-19개 역할·크기 조합마다 다섯 가지 굵기를 제공하며 전체 규격은 95종입니다. `Text`의 기본값은 `body_16_400`이고 모든 규격의 자간은 0입니다. Display·Headline의 행간은 1.25, 나머지는 1.5입니다. 영문 Display 115에는 모든 굵기에서 행간 1.2를 적용합니다. [공개 이름](../packages/ui/src/components/Text/typography.ts) · [스타일 원본](../packages/foundation/src/style/typography/)
+19개 역할·크기 조합마다 다섯 가지 굵기를 제공하며 전체 규격은 95종입니다. `Text`의 기본값은 `body_16_400`이고 모든 규격의 자간은 0입니다. 16~90px의 행간은 역할·언어·굵기에 관계없이 모두 1.4입니다. 12~15px은 1.5, 국문 Display 115는 1.25, 영문 Display 115는 1.2를 유지합니다. [공개 이름](../packages/ui/src/components/Text/typography.ts) · [스타일 원본](../packages/foundation/src/style/typography/)
 
 | 역할 · 크기 | 300 Light | 400 Regular | 500 Medium | 600 Semibold | 700 Bold |
 |---|---|---|---|---|---|
