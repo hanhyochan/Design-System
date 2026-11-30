@@ -29,13 +29,13 @@ jobs:
           cache: npm
 
       - run: npm ci
-      - run: npm run build-designSystem
+      - run: npm run build-storybook
 
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: apps/designSystem/designSystem-static
+          path: apps/storybook/storybook-static
 
       - name: hyoDesignSystem 공개
         id: deployment
